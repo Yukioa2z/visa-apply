@@ -1,15 +1,10 @@
 {
-  "updated_at": "2026-12-31T09:37:08Z",
+  "updated_at": "2027-01-01T09:56:24Z",
   "github": {
     "window_days": 14,
-    "clone_events": 155,
-    "unique_cloners": 83,
+    "clone_events": 173,
+    "unique_cloners": 90,
     "daily": [
-      {
-        "timestamp": "2026-12-17T00:00:00Z",
-        "count": 5,
-        "uniques": 5
-      },
       {
         "timestamp": "2026-12-18T00:00:00Z",
         "count": 7,
@@ -74,6 +69,11 @@
         "timestamp": "2026-12-30T00:00:00Z",
         "count": 13,
         "uniques": 11
+      },
+      {
+        "timestamp": "2026-12-31T00:00:00Z",
+        "count": 23,
+        "uniques": 15
       }
     ]
   },
@@ -761,7 +761,11 @@
     {
       "timestamp": "2026-12-30T00:00:00Z",
       "count": 13
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 23
     }
   ],
-  "cumulative_clone_events": 2058
+  "cumulative_clone_events": 2081
 }
